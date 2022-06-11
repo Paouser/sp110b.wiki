@@ -1,4 +1,5 @@
 <h1>程式碼</h1>
+
 ```
 #include <assert.h>
 #include "compiler.h"
@@ -145,7 +146,9 @@ void parse() {
   PROG();
 }
 ```
+
 <h1>輸出結果</h1>
+
 ```
 s=0;
 i=1;
