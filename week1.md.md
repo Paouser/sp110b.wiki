@@ -1,3 +1,4 @@
+```
 #include <assert.h>
 #include "compiler.h"
 
@@ -142,3 +143,4 @@ void parse() {
   tokenIdx = 0;
   PROG();
 }
+```
