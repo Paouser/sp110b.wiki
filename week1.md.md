@@ -18,4 +18,4 @@ gcc -o hello hello.c #編譯C程式,指定輸出檔名
 g++ -Wall -g -o hello hello.cpp
 ```
 
-<a href="https://blog.gtwang.org/programming/gcc-comipler-basic-tutorial-examples/" target="_blank">資料參考網站</a>
+<a href="https://blog.gtwang.org/programming/gcc-comipler-basic-tutorial-examples/" target="_blank">指令參考此網站</a>
