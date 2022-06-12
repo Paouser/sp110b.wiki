@@ -66,4 +66,4 @@
 
  a. rmmod -w 模組名稱：等待該模組停止使用再移除
 ```
-<a href="https://dotblogs.com.tw/ghoseliang/2013/02/22/91671" target="_blank">以上指令來自此網站</a>
+<a href="https://dotblogs.com.tw/ghoseliang/2013/02/22/91671" target="_blank">以上指令參考至此網站</a>
