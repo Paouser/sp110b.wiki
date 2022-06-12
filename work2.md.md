@@ -1,6 +1,5 @@
 <h1> do...while</h1>
-更改enum{}
-更改compile
+<a>更改enum{}<br>更改compile</be></a>
 
 ```
 #include <stdio.h>
