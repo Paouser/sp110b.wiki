@@ -10,3 +10,7 @@
 ```
 
 ![](https://github.com/Paouser/sp110b/blob/master/j.jpg)
+
+<h2>編譯器的六大階段</h2>
+
+![](https://github.com/Lin610313/sp110b/wiki/week4.md#%E7%B7%A8%E8%AD%AF%E5%99%A8%E7%9A%84%E5%85%AD%E5%A4%A7%E9%9A%8E%E6%AE%B5)
