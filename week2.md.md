@@ -9,6 +9,8 @@
 ![](https://github.com/Paouser/sp110b/blob/master/e.jpg)
 
 <p1>CPU0的指令集</p1><br>
-<a>L 型通常為載入儲存指令<br>A 型以算術指令為主</be><br>J 型則通常為跳躍指令</br></a>
+<a>L 型通常為載入儲存指令<br>A 型以算術指令為主</be><br>J 型則通常為跳躍指令</br></a><br>
+<h2>CPU0的指令表</h2>
+
 
 
