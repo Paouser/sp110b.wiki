@@ -54,4 +54,7 @@ append([X|Xs],Ys,[X|Zs]) :- append(Xs,Ys,Zs).
 <br>
 <p1>Prolog有三種基本的句型 1. 事實 (Facts) 2. 推論 (clause) 3. 問題 (query)，這三個基本句型又都以『謂詞』(predicate) 語法為基礎。</p1><br>
 <br>
-<p1>一個謂詞 <PR> 的語法可用 <P>(<ARGS>) 表示，這個語法有點像結構化中的函數，但其傳回值永遠為布林值，只有真與假兩種。例如，表格 7.3中的Mother(Mary, Peter), Ancestor(a,c), Ancestor(a,b), Ancestor(b,c), Ancestor(x,Peter) 等，都是謂詞。</p1>
+```
+一個謂詞 <PR> 的語法可用 <p>(<ARGS>) 表示
+```
+<p1>這個語法有點像結構化中的函數，但其傳回值永遠為布林值，只有真與假兩種。例如，表格 7.3中的Mother(Mary, Peter), Ancestor(a,c), Ancestor(a,b), Ancestor(b,c), Ancestor(x,Peter) 等，都是謂詞。</p1>
