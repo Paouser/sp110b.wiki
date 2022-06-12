@@ -16,3 +16,13 @@
 
  f. quota -v：顯示有設定磁碟容量限制的檔案系統
 ```
+2. quotacheck：檢查帳號磁碟空間的限制
+
+ a. quotacheck -a：檢查所有列在『/etc/fstab』中的檔案系統(不包含NFS)
+
+ b. quotacheck -b：在寫入新資料前，強迫備份
+
+ c. quotacheck -f：強迫檢查，並將容量記錄檔寫入
+
+ d. quotacheck -v：列出顯示結果，預設是安靜模式
+```
