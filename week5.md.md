@@ -36,3 +36,16 @@
 
  a. quotaon -a：將所有檔案系統的配額限制開啟
 ```
+```
+5. reboot：重新開機
+
+ a. reboot：重新開機
+
+ b. reboot -d：不寫入wtmp的記錄中
+
+ c. reboot -f：強迫重新開機，不呼叫shutdown
+
+ d. reboot -i：在重新開機前，先關閉所有網路介面
+
+ e. reboot -n(or sync)：在重新開機前，先將記憶體中的資料回存硬碟
+```
