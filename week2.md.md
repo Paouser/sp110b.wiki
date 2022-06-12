@@ -7,6 +7,7 @@
 ```
 <p1>暫存器用途</p1>
 
+![](https://github.com/Paouser/sp110b/blob/master/e.jpg)
 
 
 
