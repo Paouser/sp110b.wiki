@@ -8,3 +8,5 @@
 ```
 下圖為一個基本編譯器
 ```
+
+![](https://github.com/Paouser/sp110b/blob/master/j.jpg)
