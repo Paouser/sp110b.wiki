@@ -59,4 +59,26 @@ append([X|Xs],Ys,[X|Zs]) :- append(Xs,Ys,Zs).
 一個謂詞 <PR> 的語法可用 <p>(<ARGS>) 表示
 ```
 
-<p1>這個語法有點像結構化中的函數，但其傳回值永遠為布林值，只有真與假兩種。例如，表格 7.3中的Mother(Mary, Peter), Ancestor(a,c), Ancestor(a,b), Ancestor(b,c), Ancestor(x,Peter) 等，都是謂詞。</p1>
+<p1>這個語法有點像結構化中的函數，但其傳回值永遠為布林值，只有真與假兩種。例如，表格 7.3中的Mother(Mary, Peter), Ancestor(a,c), Ancestor(a,b), Ancestor(b,c), Ancestor(x,Peter) 等，都是謂詞。</p1><br>
+<br>
+<h2>範例 7.3 Prolog 的程式範例與回答</h2>
+
+```
+Prolog 推論                                       ; 說明 
+Ancestor(a, c) :- Ancestor(a, b), Ancestor(b,c).  ; 若a是b的祖先，且b是c的祖先，  則 a 是 c 的祖先
+Ancestor(a, b) :- Parent(a,b).                    ; 若a是b的尊親，則a是b的祖先
+Parent(a,b) :- Mother(a,b).                       ; 若a是b的母親，則a是b的尊親
+Parent(a,b) :- Father(a,b).                       ; 若a是b的父親，則a是b的尊親
+
+Prolog 事實                                       ; 說明 
+Mother(Mary, Peter).                              ; Mary 是 Peter 的母親
+Father(Bob, Mary).                                ; Bob 是 Mary 的父親
+
+Prolog 問題                                       ; 說明 
+?- Ancestor(x,Peter).                             ; 誰是 Peter 的組先 ? 
+
+Prolog 的回答                                     ; 說明 
+Ancestor(Mary, Peter).                            ; Mary 是 Peter 的祖先
+Ancestor(Bob, Peter).                             ; Bob 是 Peter 的祖先
+```
+
