@@ -47,3 +47,6 @@ $sqlite3 testDB.db .dump > testDB.sql
 ```
 $sqlite3 testDB.db < testDB.sql
 ```
+
+<p1>以上資料來自<p1>
+<a href="https://www.runoob.com/sqlite/sqlite-create-database.html" target="_blank">SQLite 創建數據庫|菜鳥教程</a>
