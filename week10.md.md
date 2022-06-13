@@ -6,6 +6,12 @@
 var a = function(a,b) { return a+b; }
 ```
 <p1>你可以把 1 指派給 a 變數，那麼 function 也就應該可以指派給任意一個一變數</p1><br>
+<br>
+<p1>像上述範例程式碼中 1 這樣一般的物件，可以傳入到其他 function 中，也可以從其他 function 中回傳回來。</p1><br>
+```
+function add(a, b) { return a+b; }
 
+add(1, 2); // 3
+```
 
 
