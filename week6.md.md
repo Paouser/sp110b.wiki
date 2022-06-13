@@ -14,4 +14,4 @@
 源變址暫存器（SI）。在流操作中用作源的一個指標。
 目標索引暫存器（DI）。用作在流操作中指向目標的指標。
 ```
-
+![](https://github.com/Paouser/sp110b/blob/master/o.jpg)
