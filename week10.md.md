@@ -25,3 +25,15 @@ calc(add, 1, 2); // 3
 可以將函式物件當成參數傳入另一個函式
 可以將函式物件當成另一個函式的回傳值
 ```
+<h2>範例2 JavaScript 函式</h2>
+```
+var search = function (pattern) {
+  return function(str) {
+    return str.search(pattern);
+  };
+}
+
+var searchByWill = search(/Huang/);
+
+searchByWill('Will Huang'); // 5
+```
