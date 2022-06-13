@@ -13,5 +13,12 @@ function add(a, b) { return a+b; }
 
 add(1, 2); // 3
 ```
+<p1>function 物件不但可以當成一般物件傳入到其他 function 裡，也可以從其他 function 回傳回來。</p1><br>
+```
+var add = function (a, b) { return a+b; }
+var calc = function (op, a, b) { return op(a, b) };
+
+calc(add, 1, 2); // 3
+```
 
 
