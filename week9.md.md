@@ -30,4 +30,4 @@
 ```
 
 <p1>以上資料來自</p1>
-<a href="http://www.chwa.com.tw/TResource/VS/book1/ch3/3-1.htm" target="_blank">作業系統</a>
+<a href="http://www.chwa.com.tw/TResource/VS/book1/ch3/3-1.htm" target="_blank">作業系統的功能</a>
