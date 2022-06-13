@@ -38,3 +38,5 @@ var searchByWill = search(/Huang/);
 
 searchByWill('Will Huang'); // 5
 ```
+<p1>以上參考資料來自</p1>
+<a href="https://blog.miniasp.com/post/2016/12/10/Functional-Programming-in-JavaScript" target="_blank">前端工程研究 : 理解函式編程核心概念與如何進行 JavaScript 函式編程</a>
