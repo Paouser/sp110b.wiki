@@ -15,3 +15,16 @@
 目標索引暫存器（DI）。用作在流操作中指向目標的指標。
 ```
 ![](https://github.com/Paouser/sp110b/blob/master/o.jpg)
+
+<h2>EFLAGS暫存器</h2>
+```
+AF：輔助進位旗標
+CF：進位旗標
+OF：溢位旗標
+SF：符號(負號)旗標
+PF：奇偶旗標
+ZF：零值旗標
+DF：方向旗標
+IF：中斷旗標
+TF：單步旗標
+```
