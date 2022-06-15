@@ -14,6 +14,7 @@
 ```
 
 <h2>競爭情況 範例</h2>
+
 ```
 #include <stdio.h>
 #include <pthread.h>
